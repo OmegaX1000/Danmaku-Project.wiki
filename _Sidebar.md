@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/OmegaX1000/Danmaku-Project/wiki)Home
