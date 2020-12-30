@@ -14,6 +14,6 @@ _Concepts_<br>
 ***
 _API_<br>
 
-[Configuration]()<br>
+[Configuration](https://github.com/OmegaX1000/Danmaku-Project/wiki/Configuration)<br>
 
 [Function Index]()
