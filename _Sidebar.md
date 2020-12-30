@@ -16,4 +16,4 @@ _API_<br>
 
 [Configuration]()<br>
 
-[Function Index](https://github.com/OmegaX1000/Danmaku-Project/wiki/Function-Index)
+[Function Index]()
