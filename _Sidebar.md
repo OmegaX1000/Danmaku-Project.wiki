@@ -5,4 +5,8 @@
 [Function Index](https://github.com/OmegaX1000/Danmaku-Project/wiki/Function-Index)
 
 ***
-_Concepts_
+_Concepts_<br>
+
+[Bullet]()<br>
+
+[Barrage]()<br>
