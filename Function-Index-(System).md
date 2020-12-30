@@ -1,1 +1,1 @@
-WIP Page
+<h2><code>Danmaku_Init()</code></h2>
