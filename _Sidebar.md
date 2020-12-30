@@ -2,7 +2,7 @@
 
 [About & Support](https://github.com/OmegaX1000/Danmaku-Project/wiki/About-&-Support)<br>
 
-[Features]()<br>
+[Features](https://github.com/OmegaX1000/Danmaku-Project/wiki/Features)<br>
 
 ***
 _Concepts_<br>
