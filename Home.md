@@ -1,1 +1,1 @@
-Danmaku Project is a bullet hell library for Gamemaker Studio 2.3.0 that allows you to create and manipulate bullet patterns you see in games like Touhou. 
+Danmaku Project is a bullet hell library for Gamemaker Studio 2.3.0 that allows you to create and manipulate bullet patterns you see in games like Touhou with minimal impact on performance. 
