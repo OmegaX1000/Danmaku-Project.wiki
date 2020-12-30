@@ -1,1 +1,1 @@
-WIP Page
+Bullets are the Projectiles on screen used in Bullet Hell games.
