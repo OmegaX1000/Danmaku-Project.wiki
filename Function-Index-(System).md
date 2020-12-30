@@ -1,1 +1,1 @@
-<h2><code>Danmaku_Init()</code></h2>
+<h3><code>Danmaku_Init()</code></h3>
