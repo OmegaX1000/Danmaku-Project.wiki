@@ -7,7 +7,7 @@
 ***
 _Concepts_<br>
 
-[Bullet]()<br>
+[Bullet](https://github.com/OmegaX1000/Danmaku-Project/wiki/Bullet)<br>
 
 [Barrage](https://github.com/OmegaX1000/Danmaku-Project/wiki/Barrage)<br>
 
