@@ -1,1 +1,1 @@
-WIP Page
+Barrages are what hold all of the bullets.
