@@ -1,1 +1,1 @@
-Barrages are what hold all of the bullets.
+Barrages are what hold all of the bullets you create.
