@@ -1,4 +1,4 @@
-<p>Bullets are the Projectiles on screen used in Bullet Hell games.</p>
+<p>Bullets are the Projectiles on screen used in Bullet Hell games, Weather it comes from the enemies or from you.</p>
 
 <p>All Bullets contain the following properties:</p>
 <table>
