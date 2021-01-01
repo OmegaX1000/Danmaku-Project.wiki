@@ -13,5 +13,17 @@
             <td>Barrage Group</td> 
             <td>What Barrage Group does this Bullet Belong to.</td>
         </tr>
+        <tr>
+            <td>Sprite</td> 
+            <td>Current Sprite of the Bullet.</td>
+        </tr>
+        <tr>
+            <td>X</td> 
+            <td>The Current X Position of the Bullet.</td>
+        </tr>
+        <tr>
+            <td>Y</td> 
+            <td>The Current Y Position of the Bullet.</td>
+        </tr>
     </tbody>
 </table>
