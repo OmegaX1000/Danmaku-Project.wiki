@@ -11,11 +11,11 @@
     <tbody>
         <tr>
             <td>Barrage Group</td> 
-            <td>What Barrage Group does this Bullet Belong to.</td>
+            <td>The Barrage Group this Bullet belong to.</td>
         </tr>
         <tr>
             <td>Sprite</td> 
-            <td>Current Sprite of the Bullet.</td>
+            <td>The Current Sprite of the Bullet.</td>
         </tr>
         <tr>
             <td>X</td> 
