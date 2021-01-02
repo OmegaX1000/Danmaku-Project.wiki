@@ -1,4 +1,4 @@
-<p>Bullets are the Projectiles on screen used in Bullet Hell games, Weather it comes from the enemies or from you.</p>
+<p>Bullets are the Projectiles on screen used in Bullet Hell games and are responsible for the beautiful patterns you see in games like Touhou.</p>
 
 <p>All Bullets contain the following properties:</p>
 <table>
