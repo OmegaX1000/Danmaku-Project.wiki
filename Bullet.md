@@ -18,6 +18,14 @@
             <td>The Current Sprite of the Bullet.</td>
         </tr>
         <tr>
+            <td>Sprite Index</td> 
+            <td>The Current Sprite Index of the Bullet.</td>
+        </tr>
+        <tr>
+            <td>AnimSpeed</td> 
+            <td>The rate at which the Bullet sprite animates. (1 being 100% speed)</td>
+        </tr>
+        <tr>
             <td>X</td> 
             <td>The Current X Position of the Bullet.</td>
         </tr>
