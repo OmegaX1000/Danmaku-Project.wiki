@@ -5,7 +5,7 @@
     <thead>
         <tr>
             <th>Name</th>
-            <th>Argument Type</th>
+            <th>Data Type</th>
             <th>Description</th>
         </tr>
     </thead>
